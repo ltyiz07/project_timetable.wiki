@@ -1,7 +1,7 @@
 from set_trial_3 import SetMaker
 # matcher_1    =>    sort_time    =>    table
 
-#1. class input:
+# 1. class input:
 first = [{"mon_1", "mon_2", "mon_3"}, {"mon_4", "mon_5", "mon_6"}, {"wed_1", "wed_2", "wed_3"}]
 second = [{"mon_5", "mon_6", "mon_7"}, {"thu_2", "thu_3", "thu_4"}, {"fri_1", "fri_2", "fri_3"}]
 third = [{"mon_1", "mon_2", "mon_3", "wed_1", "wed_2", "wed_3"},
@@ -9,9 +9,9 @@ third = [{"mon_1", "mon_2", "mon_3", "wed_1", "wed_2", "wed_3"},
 fourth = [{"tue_2", "tue_3"}, {"wed_2", "wed_3"}, {"thu_2", "thu_3"}]
 fifth = [{"wed_4", "wed_5", "wed_6"}, {"fri_5", "fri_6", "fri_7"}]
 
-#2. matcher
-# input : user input : sets in list
-# output : class_set, class_seq
+# 2. matcher
+## input : user input : sets in list
+## output : class_set, class_seq
 trial = SetMaker()
 
 trial.matcher_1(first, second)
@@ -21,12 +21,12 @@ trial.matcher_1(trial.class_set, fifth, trial.class_seq)
 for i in trial.class_set:
     print(i)
 
-#3. Sort data with times
+# 3. Sort data with times
 time_sorted_list = []
 for i in trial.class_set:
     time_sorted_list.append(trial.sort_time(i))
 
-#4. print in on table
+# 4. print in on table
 for j, i in enumerate(time_sorted_list):
     print((j + 1), '*' * 55)
     trial.table(i)
